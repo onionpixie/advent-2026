@@ -13,9 +13,9 @@ public class Day
     /// <summary>
     /// returns first line of input file as a char array
     /// </summary>
-    public static char[] GetInputAsCharArray(int day)
+    public static char[] GetInputAsCharArray(int day, bool isDemo)
     {
-        return InputLines(day)[0].ToCharArray();
+        return InputLines(day, isDemo)[0].ToCharArray();
     }
 
     /// <summary>
