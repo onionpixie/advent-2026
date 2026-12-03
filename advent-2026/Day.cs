@@ -5,9 +5,9 @@ public class Day
     public static string[] InputLines(int day, bool isDemo = false)
     {
         if (isDemo)
-            return File.ReadAllLines($"../../../InputFiles/Day{day}Demo.txt");
+            return File.ReadAllLines($"InputFiles/Day{day}Demo.txt");
 
-        return File.ReadAllLines($"../../../InputFiles/Day{day}.txt");
+        return File.ReadAllLines($"InputFiles/Day{day}.txt");
     }
 
     /// <summary>
@@ -21,9 +21,9 @@ public class Day
     /// <summary>
     /// returns lines of input files as char matrix
     /// </summary>
-    public static char[][] GetInputAsCharMatrix(int day)
+    public static char[][] GetInputAsCharMatrix(int day, bool isDemo)
     {
-        var inputLines = InputLines(day);
+        var inputLines = InputLines(day, isDemo);
         var matrix = new char[inputLines.Length][];
         for (int i = 0; i < inputLines.Length; i++)
         {
