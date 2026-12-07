@@ -1,4 +1,4 @@
 ﻿using AdventOfCode;
 
-var day = new Day3();
-Console.WriteLine(day.SolveB());
+var day = new Day7();
+Console.WriteLine(day.SolveA());
